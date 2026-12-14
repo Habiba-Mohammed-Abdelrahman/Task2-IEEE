@@ -1,0 +1,232 @@
+/* External CSS: اكتب الستايل هنا */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+.promo {
+  display: none;
+}
+
+.site-header {
+  height: 75px;
+  padding: 0 5%;
+  background: #10182c;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.brand img {
+  width: 35%;
+}
+
+.main-nav ul {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+}
+
+.main-nav a {
+  color: #c2c9d6;
+  text-decoration: none;
+  text-transform: uppercase;
+  font-size: 12px;
+}
+
+/* ......................................................... */
+
+.hero {
+  height: 95vh;
+  padding: 300px 20px;
+  text-align: center;
+  color: white;
+  background-image:
+    
+    url("images/hero.jpg");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.hero h1 {
+  font-size: 65px;
+  margin-bottom: 25px;
+}
+
+.accent {
+  color: #35b8ef;
+}
+
+.lead {
+  width: 35%;
+  margin: 0 auto 30px;
+  color: #c3ccdc;
+  font-size: 20px;
+}
+
+.btn {
+  padding: 15px 25px;
+  margin: 0 4px;
+  border: 1px solid #35b8ef;
+  border-radius: 5px;
+  background: #35b8ef;
+  color: #10243d;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.btn-outline {
+  background: #35b7ef00;
+  border-color: white;
+  color: white;
+}
+
+/* ................................................................ */
+
+.features {
+  padding: 100px 20px 100px;
+  background: #f8fafc;
+  text-align: center;
+}
+
+.container {
+  width: 750px;
+  margin: auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 20px;
+  text-align: left;
+}
+
+.container h2,
+.section-sub {
+  width: 100%;
+  text-align: center;
+}
+
+.card {
+  width: 31%;
+  padding: 20px;
+  border: 1px solid #e5e9ef;
+  border-top: 3px solid #6664f4;
+  border-radius: 10px;
+  background: white;
+}
+
+.features h2,
+.skills h2 {
+  font-size: 25px;
+  margin-bottom: 10px;
+}
+
+.section-sub {
+  color: #687487;
+  font-size: 15px;
+  margin-bottom: 10px;
+}
+
+.card-2 {
+  border-top-color: #35b8ef;
+}
+
+.card-3 {
+  border-top-color: #e86caf;
+}
+
+.num {
+  color: #7774e9;
+  font-size: 10px;
+  font-weight: bold;
+}
+
+.card h3 {
+  margin: 8px 0;
+  font-size: 15px;
+}
+
+.card p {
+  color: #657184;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+/* ......................................................... */
+
+.skills {
+  padding: 50px 20px 60px;
+  text-align: center;
+}
+
+.skills h2 {
+  margin-bottom: 25px;
+}
+
+.skills ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  list-style: none;
+}
+
+.skills li {
+  padding: 7px 15px;
+  border: 1px solid #cfccf7;
+  border-radius: 20px;
+  background: #eeedff;
+  color: #5d58c9;
+  font-size: 10px;
+  font-weight: bold;
+}
+
+.ghost {
+  display: none;
+}
+
+/* ................................................................. */
+
+.cta {
+  padding: 60px 20px;
+  text-align: center;
+  color: white;
+  background: #3097ce;
+}
+
+.cta h2 {
+  font-size: 25px;
+  margin-bottom: 10px;
+}
+
+.cta p {
+  margin-bottom: 20px;
+  color: #e4edff;
+  font-size: 15px;
+}
+
+.btn-light {
+  background: white;
+  border-color: white;
+  color: #5149c9;
+}
+
+.site-footer {
+  padding: 20px;
+  text-align: center;
+  background: #10182c;
+  color: #8490a4;
+}
+
+.site-footer p {
+  font-size: 9px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
